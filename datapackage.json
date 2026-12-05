@@ -494,14 +494,13 @@
             "staticData": [
               {
                 "year": 2023,
-                "v": 16.7,
-                "label": "United States 16.7%"
+                "v": 15.3,
+                "label": "United States 16.7% in 2023"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -8,
             "textAnchor": "end"
           },
           {
@@ -509,7 +508,7 @@
             "staticData": [
               {
                 "year": 2023,
-                "v": 13.4,
+                "v": 13.9,
                 "label": "Eight other rich countries: 10% to 12%"
               }
             ],
@@ -522,17 +521,16 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2000,
+                "year": 2023,
                 "v": 6.83,
-                "label": "Average country 6.8% (2023)"
+                "label": "Average country 6.8% in 2023"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -6,
-            "textAnchor": "start",
-            "dx": 4
+            "dy": 12,
+            "textAnchor": "end"
           }
         ]
       }
