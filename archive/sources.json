@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_CHEGDP_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_CHEGDP_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 48305,
+    "sha256": "0145d3fc0aed773e7c93466a7fff82ea25f81fee7b98e5a65cd46fd5cc116d5c"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_CHE_pc_US_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_CHE_pc_US_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 56269,
+    "sha256": "0c1ba0f8ce24ab9df8c93531c00a8016f81e5b76c223faa779486ddd522ccfea"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_OOP_pc_US_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_OOP_pc_US_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 54471,
+    "sha256": "d2fb7fcfbf282f6b23bedaafef9d9f6806f5db7cceede60d0959db04c5f06152"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_GGHE-DGDP_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_GGHE-DGDP_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 47761,
+    "sha256": "1e3c006a76d2674823771798823f397e0ec44a7d50902ee5d76c10c103b49211"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_GGHE-DCHE_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_GGHE-DCHE_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 51832,
+    "sha256": "3e72a215c010f7732979c210c0ea51376a84400e067625a5c676ffe566739f69"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_OOPSCHE_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_OOPSCHE_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 51273,
+    "sha256": "e43a4692f78941e922547aa57b522dc9c8b98c40f1f78b25d8b267f9f24e87d5"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_PVT-DCHE_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_PVT-DCHE_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 51421,
+    "sha256": "1bd10e1066109c2445a711f90949e6cd230e033c71f4e5368b8f0483940b69fd"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_EXTCHE_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_EXTCHE_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 42542,
+    "sha256": "7ac8b8d9df90e051edb7b0e51b63579d926dc0003bb55d7b31966443d965e2e4"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/GHED_GGHE-DGGE_SHA2011?$select=IndicatorCode,SpatialDimType,SpatialDim,ParentLocationCode,TimeDim,Dim1,NumericValue,Low,High,Comments,Date",
+    "file": "GHED_GGHE-DGGE_SHA2011.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 48030,
+    "sha256": "4f01be443f8d763bdc08e45a8bdafc5949bc939c51bfba33a8bf1a463489e8dd"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues",
+    "file": "dimension-COUNTRY.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 3109,
+    "sha256": "b93d5f4b9035138260038c0506e4fd1cc48abdd8478d984ca92cbbb00a8896a5"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/DIMENSION/REGION/DimensionValues",
+    "file": "dimension-REGION.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 669,
+    "sha256": "485f9ababbcb1facd3feccae9f85faa0c0dd4a069cce105fff65766c8d229e3b"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/DIMENSION/WORLDBANKINCOMEGROUP/DimensionValues",
+    "file": "dimension-WORLDBANKINCOMEGROUP.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 196,
+    "sha256": "b156265f23b2135f2fd54c24378199a8ca6ceb3b8d064180f9cc6e0ccaddf3db"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode eq 'GHED_CHEGDP_SHA2011' or IndicatorCode eq 'GHED_CHE_pc_US_SHA2011' or IndicatorCode eq 'GHED_OOP_pc_US_SHA2011' or IndicatorCode eq 'GHED_GGHE-DGDP_SHA2011' or IndicatorCode eq 'GHED_GGHE-DCHE_SHA2011' or IndicatorCode eq 'GHED_OOPSCHE_SHA2011' or IndicatorCode eq 'GHED_PVT-DCHE_SHA2011' or IndicatorCode eq 'GHED_EXTCHE_SHA2011' or IndicatorCode eq 'GHED_GGHE-DGGE_SHA2011'",
+    "file": "indicators.json.gz",
+    "retrieved": "2026-12-05",
+    "bytes": 324,
+    "sha256": "adc701882c09a37598dad4e5247ebce74f223128a490cffc08129243ba6b0a6b"
+  },
+  {
+    "url": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+    "file": "who-data-terms-and-conditions.html",
+    "retrieved": "2026-12-05",
+    "bytes": 187793,
+    "sha256": "5666a68841400805573ca32cf6a5407504aecb2e0a555fee0587d3d8259c2f87"
+  },
+  {
+    "url": "https://www.who.int/about/policies/publishing/copyright",
+    "file": "who-copyright-licensing.html",
+    "retrieved": "2026-12-05",
+    "bytes": 193029,
+    "sha256": "a7e70f232ed0a52a9b079efc42ae7bc80d7ecda54793eb25559bb14efe8301f8"
+  }
+]
