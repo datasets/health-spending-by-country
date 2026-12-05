@@ -3,7 +3,7 @@
 Claims: README lede, "What stands out", Data counts, Caveats; the three `views` and the description in datapackage.json. All from WHO GHO API responses retrieved 2026-12-05 (archived gzipped in `archive/`; `data/*.csv` are built from them by `scripts/build.mjs`).
 
 - United States 2023: 16.69% of GDP ("16.7%"), $13,473 per person ("about $13,500"); 2000: 12.49% ("12.5%"); 2020: 18.51% ("18.5%"). Highest per person of all 193 countries with data; share of GDP exceeded only by Tuvalu (27.1%) and Naoero (18.2%).
-- Average country (WHO's "global" row, which equals the plain mean of the country rows, checked) 2023: 6.83% of GDP ("6.8%"), $1,436.5 per person ("about $1,440"); 2000: 5.44% ("5.4%"), $445.2 ("about $445").
+- Average country (WHO's "global" row, which matches the plain mean of the country rows to within about 0.05) 2023: 6.83% of GDP ("6.8%"), $1,436.5 per person ("about $1,440"); 2000: 5.44% ("5.4%"), $445.2 ("about $445").
 - Germany 11.74, Switzerland 11.69, France 11.51, Sweden 11.15, Canada 11.18, Japan 10.73, UK 10.99, Australia 10.39 ("between 10.4% and 11.7%", view: "10% and 12%").
 - 2023 of 194 countries with a GDP share: 29 at 10% or more, 69 under 5%.
 - Per person 2023: Madagascar $17.44, US $13,473, ratio 772 ("more than 750 times"); average high-income country $3,673 ("about $3,700"), average low-income country $45.1 ("about $45").
@@ -34,4 +34,4 @@ print([(a["group_code"],a["health_spending_per_person_usd"]) for a in A if a["ye
 print(len(R),len({r["iso3"] for r in R}),len(A))
 PY
 ```
-- Aggregates: WHO's world, region and income-group rows equal the plain means of their countries (world 2000 and 2023 checked, all five ratio and per-person columns): they are country averages, labelled as such in README, views, column descriptions and the world row name.
+- Aggregates: WHO's world row matches the plain mean of the country rows to within about 0.05 (2013 external share: 10.03 against 10.09; 2023 per person $1,436.54 against $1,436.51): they are country averages, labelled as such in README, views, column descriptions and the world row name.

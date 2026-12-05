@@ -29,7 +29,7 @@ Each request asks for every year and the columns `IndicatorCode, SpatialDimType,
 - **Not fetched.** The PPP-dollar per-capita series (`GHED_CHE_pc_PPP_SHA2011`, `GHED_OOP_pc_PPP_SHA2011`, `GHED_GGHE-D_pc_PPP_SHA2011` and others) are listed in the API's indicator table but return 0 rows (checked 2026-12-05). Primary health care (`GHED_PHC_*`) series were left out as a different topic.
 - **Years.** 2000 to 2023 (all WHO has). WHO's own load date on the values is 2025-12-05.
 - **Values.** WHO's `NumericValue`, unchanged. No value is rounded, filled, smoothed or computed. Uncertainty bounds are not published for these series (`Low`, `High` empty); `Comments` are empty.
-- **Aggregates.** World, the six WHO regions and four World Bank income groups, as WHO publishes them. They are unweighted means of the countries in each group (checked 2026-12-05: the 2000 and 2023 world values equal the plain mean of the country values, including per-person dollars), so the build names the world row "World (average of countries)" and the README says so. They are not population- or GDP-weighted totals. WHO sub-regions and UN regions are skipped.
+- **Aggregates.** World, the six WHO regions and four World Bank income groups, as WHO publishes them. They are unweighted means of the countries in each group (checked 2026-12-05: the world values match the plain mean of the country values to within about 0.05 point or dollar; 2000 and 2023 match to the fourth digit except per-person dollars (off by about $0.03); a few years differ by up to 0.05 point), so the build names the world row "World (average of countries)" and the README says so. They are not population- or GDP-weighted totals. WHO sub-regions and UN regions are skipped.
 - **Name.** `health-spending-by-country`, the phrase a reader would search for.
 
 ## Build checks
@@ -48,7 +48,7 @@ Quoted from https://www.who.int/about/policies/publishing/data-policy/terms-and-
 
 > You will not sell or otherwise transfer the Datasets and/or data contained therein to any third party, except within the Licensed Use. [...] Datasets shall not be used for or in conjunction with the promotion of a commercial enterprise and/or its product(s) or service(s), and/or in any way that suggests that WHO endorses any specific company, products or services.
 
-These are not open-licence terms (the DataPressr checker's allowlist flags them: datapressr-w6u.4). Rufus decided on 4 Dec 2026 that semi-closed sources are fine to publish on what their terms allow. The build selects, labels and reshapes and does not change any value.
+These are not open-licence terms (the DataPressr checker's allowlist flags them: datapressr-w6u.4). Rufus decided on 4 Dec 2026 that semi-closed sources are fine to publish on what their terms allow. The build selects, labels and reshapes and does not change any value. WHO's terms allow only minimal alteration of tables and figures and no separate WHO authorisation was sought; this is recorded as a risk.
 
 ## Upkeep
 
