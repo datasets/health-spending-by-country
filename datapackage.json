@@ -1,7 +1,7 @@
 {
   "name": "health-spending-by-country",
   "title": "Health Spending by Country",
-  "description": "How much each country spends on health, as a share of GDP and per person, and who pays. The United States spends 16.7% of GDP, about $13,500 a person; the average country spends 6.8%.",
+  "description": "The United States spends 16.7% of its GDP on health, about $13,500 a person, more per person than any other country; the average country spends 6.8%. How much each country spends on health, as a share of GDP and per person, and who pays, every year since 2000, from the World Health Organization.",
   "status": "monitored",
   "keywords": [
     "health spending by country",
@@ -289,7 +289,7 @@
   "views": [
     {
       "name": "us-vs-rich-countries",
-      "title": "US health spending against other rich countries, 2000 to 2023",
+      "title": "The US spends far more of its GDP on health than other rich countries",
       "description": "Health spending as a share of GDP. The United States went from 12.5% in 2000 to 16.7% in 2023 (18.5% in 2020), while eight other rich countries sit between 10% and 12%. The average country spends 6.8%.",
       "resourceName": "health-spending-countries",
       "specType": "plot",
@@ -537,7 +537,7 @@
     },
     {
       "name": "out-of-pocket-share",
-      "title": "Countries where households pay most of the health bill, 2023",
+      "title": "In some countries households pay four-fifths of the health bill themselves",
       "description": "Out-of-pocket spending as a share of all health spending in 2023, for countries above 65%. Armenia (80%), Bangladesh (79%), Turkmenistan (77%) and Afghanistan (77%) lead; the average country is at 30% and the United States at 11%.",
       "resourceName": "health-spending-countries",
       "specType": "plot",
@@ -578,7 +578,7 @@
     },
     {
       "name": "world-who-pays",
-      "title": "Who pays for health care in the average country since 2000",
+      "title": "Households now pay less of the health bill in the average country, and foreign aid more",
       "description": "Government, out-of-pocket and foreign-aid shares of health spending, averaged across countries. Households' direct payments fell from 37% in 2000 to 30% in 2023, while foreign funds roughly doubled from 5% to 10%; government stayed near 52%.",
       "resourceName": "health-spending-aggregates",
       "specType": "plot",
